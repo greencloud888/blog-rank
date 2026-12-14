@@ -1,6 +1,12 @@
 {
  "siteTitle": "블로그 순위 : 바디컨설팅",
  "groups": [],
- "blogIds": [],
+ "blogIds": [
+  {
+   "id": "wontae123",
+   "name": "프리테크",
+   "owner": "김원태"
+  }
+ ],
  "postLinks": []
 }
