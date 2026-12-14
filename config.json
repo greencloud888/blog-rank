@@ -1,6 +1,13 @@
 {
  "siteTitle": "블로그 순위 : 바디컨설팅",
- "groups": [],
+ "groups": [
+  {
+   "id": 1,
+   "name": "망원점",
+   "keywords": [],
+   "detailKeywords": []
+  }
+ ],
  "blogIds": [
   {
    "id": "wontae123",
