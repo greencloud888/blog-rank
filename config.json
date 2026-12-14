@@ -4,7 +4,16 @@
   {
    "id": 1,
    "name": "망원점",
-   "keywords": [],
+   "keywords": [
+    {
+     "id": 1,
+     "text": "망원동 pt"
+    },
+    {
+     "id": 2,
+     "text": "망원역 pt"
+    }
+   ],
    "detailKeywords": []
   }
  ],
